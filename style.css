@@ -1,0 +1,388 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #e7e9ea;
+    display: flex;
+    justify-content: center;
+}
+
+/* Three-column master grid configuration */
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1250px;
+    min-height: 100vh;
+}
+
+/* ================= LEFT SIDEBAR STYLES ================= */
+.sidebar-left {
+    flex: 0.7;
+    min-width: 250px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #2f3336;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.logo {
+    font-size: 30px;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    font-size: 20px;
+    color: #e7e9ea;
+    text-decoration: none;
+    border-radius: 9999px;
+    transition: background 0.2s;
+}
+
+.nav-item:hover {
+    background-color: #16181c;
+}
+
+.nav-item.active {
+    font-weight: bold;
+}
+
+.btn-post {
+    background-color: #1d9bf0;
+    border: none;
+    padding: 15px;
+    border-radius: 9999px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* Left Sidebar Footer User Block */
+.user-profile {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 9999px;
+}
+
+.avatar {
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+    background-color: #333639;
+}
+
+.user-info .name {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.user-info .handle {
+    color: #71767b;
+    font-size: 15px;
+}
+
+/* ================= CENTER FEED STYLES ================= */
+.main-feed {
+    flex: 1.5;
+    border-right: 1px solid #2f3336;
+    max-width: 600px;
+}
+
+.feed-tabs {
+    display: flex;
+    border-bottom: 1px solid #2f3336;
+    position: sticky;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+.tab {
+    flex: 1;
+    text-align: center;
+    padding: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #71767b;
+    position: relative;
+}
+
+.tab.active {
+    color: #e7e9ea;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 4px;
+    background-color: #1d9bf0;
+    border-radius: 2px;
+}
+
+/* Compose Widget */
+.whats-happening {
+    display: flex;
+    padding: 16px;
+    gap: 12px;
+    border-bottom: 1px solid #2f3336;
+}
+
+.input-area {
+    flex-grow: 1;
+}
+
+.input-area input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #e7e9ea;
+    font-size: 20px;
+    outline: none;
+    padding: 12px 0;
+}
+
+.input-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #2f3336;
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.toolbar-icons {
+    display: flex;
+    gap: 16px;
+    color: #1d9bf0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-post-sm {
+    background-color: #1d9bf0;
+    opacity: 0.5; /* Emulating disabled reference image state */
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Threaded Post Cards */
+.post-card {
+    padding: 16px;
+    border-bottom: 1px solid #2f3336;
+}
+
+.post-header {
+    display: flex;
+    gap: 12px;
+}
+
+.post-meta .author-name {
+    font-weight: bold;
+    margin-right: 4px;
+}
+
+.post-meta .author-handle {
+    color: #71767b;
+}
+
+.post-text {
+    margin-top: 4px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+/* Thread nested element container block */
+.nested-reply-container {
+    margin-top: 12px;
+    margin-left: 52px;
+    border: 1px solid #2f3336;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.reply-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.child-avatar {
+    width: 20px;
+    height: 20px;
+}
+
+.reply-meta {
+    font-size: 14px;
+}
+
+.reply-meta .author-name {
+    font-weight: bold;
+}
+
+.reply-meta .author-handle {
+    color: #71767b;
+}
+
+.reply-text {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.embedded-media {
+    width: 100%;
+    background-color: #16181c;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #2f3336;
+}
+
+.media-placeholder {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: #71767b;
+}
+
+/* Post Engagement Footer Icons */
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    max-width: 420px;
+    margin-top: 12px;
+    margin-left: 52px;
+    color: #71767b;
+    font-size: 13px;
+}
+
+.action-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.action-item:hover {
+    color: #1d9bf0;
+}
+
+/* ================= RIGHT SIDEBAR WIDGET STYLES ================= */
+.sidebar-right {
+    flex: 1;
+    padding: 12px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #202327;
+    padding: 12px;
+    border-radius: 9999px;
+    color: #71767b;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e7e9ea;
+    width: 100%;
+}
+
+.widget-card {
+    background-color: #16181c;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.widget-card h3 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.widget-card p {
+    font-size: 14px;
+    color: #e7e9ea;
+    line-height: 18px;
+}
+
+.btn-subscribe {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px;
+    border-radius: 9999px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Trend lists components inside widget */
+.trend-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+
+.trend-category {
+    font-size: 13px;
+    color: #71767b;
+}
+
+.trend-topic {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.trend-count {
+    font-size: 13px;
+    color: #71767b;
+}
+
+}

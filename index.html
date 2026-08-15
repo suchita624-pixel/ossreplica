@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Replica Layout</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- ================= LEFT NAVIGATION SIDEBAR ================= -->
+        <aside class="sidebar-left">
+            <div class="logo">
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+            <nav class="nav-menu">
+                <a class="nav-item active"><span>Home</span></a>
+                <a class="nav-item"><span>Explore</span></a>
+                <a class="nav-item"><span>Notifications</span></a>
+                <a class="nav-item"><span>Follow</span></a>
+                <a class="nav-item"><span>Chat</span></a>
+                <a class="nav-item"><span>Grok</span></a>
+                <a class="nav-item"><span>Bookmarks</span></a>
+                <a class="nav-item"><span>Creator Studio</span></a>
+                <a class="nav-item"><span>Premium</span></a>
+                <a class="nav-item"><span>Profile</span></a>
+                <a class="nav-item"><span>More</span></a>
+            </nav>
+            <button class="btn-post-sm">Post</button>
+            
+            <div class="user-profile">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="name">aitoss</span><br>
+                    <span class="handle">@aitoss</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ================= CENTER MAIN FEED ================= -->
+        <main class="main-feed">
+            <!-- Top Feed Tabs -->
+            <div class="feed-tabs">
+                <div class="tab active">For you</div>
+                <div class="tab">Following</div>
+                <div class="tab">Politics</div>
+                <div class="tab">Gaming</div>
+                <div class="tab">Movies & TV</div>
+                <div class="tab">+</div>
+            </div>
+
+            <!-- "What's happening?" Input Box -->
+            <div class="whats-happening">
+                <div class="avatar"></div>
+                <div class="input-area">
+                    <input type="text" placeholder="What's happening?">
+                    <div class="input-toolbar">
+                        <div class="input-toolbar"></div>
+                        <button class="btn-post-sm" disabled>Post</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Threaded Post Component -->
+            <article class="post-card">
+                <div class="post-header">
+                    <div class="avatar parent-avatar"></div>
+                    <div class="post-meta">
+                        <span class="author-name">Elon Musk</span>
+                        <span class="author-handle">@elonmusk · 2h</span>
+                        <p class="post-text">Slavery was ended primarily by Britain</p>
+                    </div>
+                </div>
+
+                <!-- Nested Content Box -->
+                <div class="nested-reply-container">
+                    <div class="reply-header">
+                        <div class="avatar child-avatar"></div>
+                        <div class="reply-meta">
+                            <span class="author-name">iamyesyouareno</span>
+                            <span class="author-handle">@iamyesyouareno · Aug 3</span>
+                        </div>
+                    </div>
+                    <p class="reply-text">The inconvenient truth.</p>
+                    
+                    <div class="embedded-media">
+                        <div class="media-placeholder">
+                        
+                           
+                            <img src="https://img.freepik.com/premium-vector/x-twitter-post-tweet-mockup-dark-mode-with-editable-text-vector-x-mockup_689387-195.jpg?w=2000" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Engagement Action Bar -->
+                <div class="post-actions">
+                    <span class="action-item"> 1.2K</span>
+                    <span class="action-item"> 4.5K</span>
+                    <span class="action-item">24K</span>
+                    <span class="action-item"> 521</span>
+                </div>
+            </article>
+        </main>
+
+        <!-- ================= RIGHT SIDEBAR widgets ================= -->
+        <aside class="sidebar-right">
+            <!-- Search bar widget -->
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="widget-card">
+                <h3>Subscribe to Premium</h3>
+                <p>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
+                <button class="btn-subscribe">Subscribe</button>
+            </div>
+
+            <!-- Trends / What's Happening Widget -->
+            <div class="widget-card">
+                <h3>Today's News</h3>
+                <div class="class">
+                   <h4><span>Yash's 'Toxic' Trailer Countdown Builds Intense Buzz</span></h4>
+                    <span class="trend-category"> 2 days ago . Entertainment . 10.3K posts</span><br>
+                   <h4><span>Rajya Sabha Erupts Over Ram Temple Donation Theft Allegations</span></h4>
+                    <span class="trend-category">Trending now . News . 859 posts</span><br>
+                    <h4><span>Delhi Police Uncover Fake Accounts in CJP Protest Probe</span></h4>
+                    <span class="trend-category">Trending now . News . 1,741 posts</span>
+                </div>
+                <h3>What's happening</h3>
+                
+                <div class="trend-item">
+                    <span class="trend-category">Entertainment . Trending</span>
+                    <span class="trend-topic">#MalavikaMohanan</span>
+                    <span class="trend-count">45.2K posts</span>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-category">Trending in India</span>
+                    <span class="trend-topic">#IndiGo20</span>
+                </div>
+
+                <div class="trend-item">
+                    <span class="trend-category">Politics . Trending</span>
+                    <span class="trend-topic">#gaumata_rashtramata</span>
+                </div>
+            </div>
+        </aside>
+
+    </div>
+
+</body>
+</html>
